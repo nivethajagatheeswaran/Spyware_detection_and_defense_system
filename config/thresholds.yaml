@@ -1,0 +1,4 @@
+spyware:
+  low_risk: 0.2
+  medium_risk: 0.5
+  high_risk: 0.75
